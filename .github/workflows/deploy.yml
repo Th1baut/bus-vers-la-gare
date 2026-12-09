@@ -1,0 +1,64 @@
+# Même méthode que Dashboard : GitHub Actions → SFTP (lftp) vers www/bus sur l'hébergement OVH.
+# Secrets à créer dans ce dépôt : OVH_FTP_HOST, OVH_FTP_USER, OVH_FTP_PASSWORD (mêmes valeurs que Dashboard).
+# Ne touche à rien en dehors de www/bus.
+
+name: Déployer sur OVH
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: {}
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      - name: Tests
+        run: node tests/test.js
+
+      - name: Préparer les fichiers à envoyer
+        run: |
+          mkdir -p "$RUNNER_TEMP/site/data"
+          cp index.html style.css app.js gtfs.js sw.js manifest.webmanifest icon.svg update.php "$RUNNER_TEMP/site/"
+          cp data/horaires.json "$RUNNER_TEMP/site/data/"
+          # Marqueur : prouve que www/bus a été créé par ce dépôt (garde-fou ci-dessous).
+          echo "bus-vers-la-gare" > "$RUNNER_TEMP/site/.deploye-par-github"
+
+      - name: Installer lftp
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+
+      - name: Envoyer sur OVH
+        env:
+          HOST: ${{ secrets.OVH_FTP_HOST }}
+          USER: ${{ secrets.OVH_FTP_USER }}
+          LFTP_PASSWORD: ${{ secrets.OVH_FTP_PASSWORD }}
+          PROTOCOL: ${{ vars.OVH_PROTOCOL || 'sftp' }}
+        run: |
+          if [ -z "$HOST" ] || [ -z "$USER" ] || [ -z "$LFTP_PASSWORD" ]; then
+            echo "::error::Secrets OVH_FTP_HOST, OVH_FTP_USER ou OVH_FTP_PASSWORD manquants"; exit 1
+          fi
+          OPTS="set sftp:auto-confirm yes; set ssl:verify-certificate no; set net:max-retries 2;"
+          # Garde-fou : si www/bus existe, n'est pas vide et n'a pas notre marqueur, on n'écrase rien.
+          LISTE=$(lftp --env-password -u "$USER" "$PROTOCOL://$HOST" -e "$OPTS cls -a -1 www/bus/; bye" 2>/dev/null || true)
+          if [ -n "$(printf '%s' "$LISTE" | grep -v '/\.\{1,2\}/\?$')" ] && ! printf '%s' "$LISTE" | grep -q 'deploye-par-github'; then
+            echo "::error::www/bus existe déjà et n'est pas vide : rien n'est envoyé"; exit 1
+          fi
+          lftp --env-password -u "$USER" "$PROTOCOL://$HOST" -e "
+            $OPTS
+            set cmd:fail-exit yes;
+            mkdir -p www/bus/data;
+            mirror -R --exclude-glob data/ $RUNNER_TEMP/site www/bus;
+            mirror -R $RUNNER_TEMP/site/data www/bus/data;
+            chmod 755 www/bus/data;
+            bye"
