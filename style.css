@@ -1,0 +1,101 @@
+:root {
+  --bg: #f3f5f4;
+  --card: #fff;
+  --text: #17201c;
+  --muted: #5d6b65;
+  --accent: #0b6e4f;
+  --accent-2: #e8f4ef;
+  --warn-bg: #fff4d6;
+  --warn: #7a5600;
+  --err-bg: #fde4e1;
+  --err: #8f1d12;
+  --radius: 14px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1412;
+    --card: #19211e;
+    --text: #e8eeeb;
+    --muted: #9aa8a2;
+    --accent: #3fc597;
+    --accent-2: #173328;
+    --warn-bg: #3a2f10;
+    --warn: #ffd77a;
+    --err-bg: #3d1713;
+    --err: #ffb3a8;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font: 16px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+main { max-width: 640px; margin: 0 auto; padding: 16px; }
+header h1 { margin: 8px 0 0; font-size: 1.6rem; }
+.sub { margin: 4px 0 16px; color: var(--muted); font-size: .95rem; }
+.card {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 16px;
+  margin-bottom: 14px;
+  box-shadow: 0 1px 3px rgba(0,0,0,.08);
+}
+form { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-items: end; }
+form button { grid-column: 1 / -1; }
+@media (min-width: 560px) { form { grid-template-columns: 1fr 1fr auto; } form button { grid-column: auto; } }
+label { min-width: 0; display: flex; flex-direction: column; gap: 4px; font-weight: 600; font-size: .9rem; }
+label.inline { flex-direction: row; align-items: center; gap: 8px; font-weight: 400; font-size: 1rem; }
+input[type=time], input[type=date], input[type=number] {
+  font: inherit; font-size: 1.15rem; padding: 10px; border-radius: 10px;
+  border: 1px solid color-mix(in srgb, var(--muted) 40%, transparent);
+  background: var(--bg); color: var(--text); width: 100%; min-width: 0;
+}
+input[type=number] { width: 5em; display: inline-block; }
+button, .button {
+  font: inherit; font-weight: 600; cursor: pointer;
+  background: var(--accent); color: #fff; border: 0; border-radius: 10px;
+  padding: 12px 16px; text-align: center; display: inline-block;
+}
+@media (prefers-color-scheme: dark) { button, .button { color: #07140f; } }
+button.secondary, .button.secondary { background: var(--accent-2); color: var(--accent); }
+button:disabled { opacity: .5; cursor: wait; }
+summary { cursor: pointer; font-weight: 700; }
+.settings { display: grid; gap: 14px; margin-top: 12px; }
+.settings span { font-weight: 400; }
+fieldset { border: 0; padding: 0; margin: 0; display: flex; gap: 18px; flex-wrap: wrap; }
+legend { font-weight: 600; font-size: .9rem; margin-bottom: 4px; }
+
+.result .big { font-size: 1.05rem; margin: 0; color: var(--muted); }
+.result .time { font-size: 3rem; font-weight: 800; letter-spacing: -1px; color: var(--accent); line-height: 1.1; margin: 4px 0; }
+.result .detail { margin: 6px 0 0; }
+.badge {
+  display: inline-block; min-width: 2.2em; text-align: center; font-weight: 800;
+  border-radius: 6px; padding: 1px 6px; color: #fff; font-size: .95rem;
+}
+.badge.l5 { background: #e2007a; }
+.badge.l19 { background: #0072bc; }
+.alts { margin: 14px 0 0; padding: 0; list-style: none; border-top: 1px solid color-mix(in srgb, var(--muted) 25%, transparent); }
+.alts li { padding: 8px 0; border-bottom: 1px solid color-mix(in srgb, var(--muted) 15%, transparent); display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.alts .h { font-weight: 700; font-variant-numeric: tabular-nums; }
+.alts .m { color: var(--muted); font-size: .9rem; }
+.note { color: var(--muted); font-size: .9rem; margin: 10px 0 0; }
+
+.banner { border-radius: var(--radius); padding: 12px 14px; margin-bottom: 14px; font-size: .95rem; }
+.banner.warn { background: var(--warn-bg); color: var(--warn); }
+.banner.err { background: var(--err-bg); color: var(--err); }
+.banner a, .banner button { margin-top: 6px; }
+
+.data-info { margin: 10px 0; font-size: .95rem; }
+.data-info dt { color: var(--muted); font-size: .85rem; }
+.data-info dd { margin: 0 0 6px; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.help { color: var(--muted); font-size: .88rem; }
+footer { color: var(--muted); font-size: .8rem; text-align: center; margin: 20px 0; }
+a { color: var(--accent); }
+@media (max-width: 420px) {
+  input[type=time], input[type=date] { font-size: 1rem; padding: 10px 6px; }
+}

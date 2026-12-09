@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bus vers la gare</title>
+  <meta name="theme-color" content="#0b6e4f">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>🚌 Bus vers la gare</h1>
+      <p class="sub">P+R Simone Veil → Gare La Rochelle – Jean Moulin · lignes Yélo <span id="lines-label">5 et 19</span></p>
+    </header>
+
+    <div id="banner" class="banner" hidden></div>
+
+    <section class="card">
+      <form id="form" autocomplete="off">
+        <label>Départ du train
+          <input type="time" id="train" required>
+        </label>
+        <label>Date
+          <input type="date" id="date" required>
+        </label>
+        <button type="submit">Calculer</button>
+      </form>
+    </section>
+
+    <section id="result" class="card result" hidden></section>
+
+    <details class="card">
+      <summary>Réglages</summary>
+      <div class="settings">
+        <label>Arriver à l'arrêt gare au moins
+          <span><input type="number" id="margin" min="0" max="60" step="1"> min avant le train</span>
+        </label>
+        <label>Temps pour rejoindre l'arrêt Simone Veil
+          <span><input type="number" id="walk" min="0" max="60" step="1"> min (0 = je suis déjà à l'arrêt)</span>
+        </label>
+        <fieldset>
+          <legend>Lignes</legend>
+          <label class="inline"><input type="checkbox" name="line" value="5"> Ligne 5</label>
+          <label class="inline"><input type="checkbox" name="line" value="19"> Ligne 19</label>
+        </fieldset>
+      </div>
+    </details>
+
+    <details class="card" id="data-panel">
+      <summary>Données horaires</summary>
+      <div id="data-info" class="data-info"></div>
+      <div class="actions">
+        <button type="button" id="btn-server-update">Mettre à jour depuis le serveur</button>
+        <label class="button secondary">Importer un fichier GTFS (.zip)
+          <input type="file" id="gtfs-file" accept=".zip,application/zip" hidden>
+        </label>
+        <button type="button" class="secondary" id="btn-download" hidden>Télécharger horaires.json</button>
+        <button type="button" class="secondary" id="btn-reset" hidden>Revenir aux données du serveur</button>
+      </div>
+      <p class="help">
+        Source officielle : <a id="source-link" target="_blank" rel="noopener" href="https://transport.data.gouv.fr/datasets/arrets-horaires-et-parcours-theoriques-des-reseaux-naq-lro-nva-m-1">GTFS du réseau Yélo sur transport.data.gouv.fr</a>.
+        Pour une mise à jour manuelle : télécharge le fichier « GTFS » sur cette page, puis importe-le ici.
+        L'import ne vaut que pour cet appareil ; télécharge ensuite <code>horaires.json</code> et remplace
+        <code>data/horaires.json</code> sur le serveur pour que tous tes appareils en profitent.
+      </p>
+      <p id="data-msg" class="help"></p>
+    </details>
+
+    <footer>Horaires théoriques Yélo (open data, licence ODbL). Vérifie les perturbations sur
+      <a href="https://yelo.agglo-larochelle.fr/" target="_blank" rel="noopener">yelo.agglo-larochelle.fr</a>.
+    </footer>
+  </main>
+
+  <script src="gtfs.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

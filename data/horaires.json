@@ -1,0 +1,1239 @@
+{
+ "format": 1,
+ "generated_at": "2026-12-09T12:00:00Z",
+ "source": "https://transport.data.gouv.fr/datasets/arrets-horaires-et-parcours-theoriques-des-reseaux-naq-lro-nva-m-1",
+ "feed_start": "20261121",
+ "feed_end": "20270702",
+ "feed_version": null,
+ "origin": "P+R Simone Veil",
+ "destination": "Gare La Rochelle - Jean Moulin",
+ "lines": [
+  "5",
+  "19"
+ ],
+ "services": {
+  "CA_LA_ROCHELLE:Timetable:4": {
+   "start": "20261128",
+   "end": "20270626",
+   "days": "0000010",
+   "add": [],
+   "rem": [
+    "20270501",
+    "20270508"
+   ]
+  },
+  "CA_LA_ROCHELLE:Timetable:9": {
+   "start": "20261123",
+   "end": "20270702",
+   "days": "1111100",
+   "add": [],
+   "rem": [
+    "20261224",
+    "20261225",
+    "20270101",
+    "20270329",
+    "20270506",
+    "20270517"
+   ]
+  },
+  "CA_LA_ROCHELLE:Timetable:33": {
+   "start": "20261224",
+   "end": "20261224",
+   "days": "0001000",
+   "add": [],
+   "rem": []
+  }
+ },
+ "trips": [
+  {
+   "line": "5",
+   "dep": "06:04:00",
+   "arr": "06:06:38",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "5",
+   "dep": "06:04:00",
+   "arr": "06:06:38",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "5",
+   "dep": "06:13:00",
+   "arr": "06:15:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "5",
+   "dep": "06:31:00",
+   "arr": "06:33:38",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "5",
+   "dep": "06:31:00",
+   "arr": "06:33:38",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "5",
+   "dep": "06:43:00",
+   "arr": "06:45:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "19",
+   "dep": "06:45:00",
+   "arr": "06:48:58",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "19",
+   "dep": "06:45:00",
+   "arr": "06:48:58",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "5",
+   "dep": "06:55:00",
+   "arr": "06:58:18",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "5",
+   "dep": "06:55:00",
+   "arr": "06:58:18",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "5",
+   "dep": "07:10:00",
+   "arr": "07:13:18",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "5",
+   "dep": "07:10:00",
+   "arr": "07:13:18",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "5",
+   "dep": "07:13:00",
+   "arr": "07:15:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "19",
+   "dep": "07:18:00",
+   "arr": "07:22:38",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "19",
+   "dep": "07:18:00",
+   "arr": "07:22:38",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "5",
+   "dep": "07:25:00",
+   "arr": "07:28:18",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "5",
+   "dep": "07:25:00",
+   "arr": "07:28:18",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "19",
+   "dep": "07:32:00",
+   "arr": "07:34:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "5",
+   "dep": "07:40:00",
+   "arr": "07:43:18",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "5",
+   "dep": "07:40:00",
+   "arr": "07:43:18",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "5",
+   "dep": "07:43:00",
+   "arr": "07:45:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "19",
+   "dep": "07:52:00",
+   "arr": "07:56:38",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "19",
+   "dep": "07:52:00",
+   "arr": "07:56:38",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "5",
+   "dep": "07:55:00",
+   "arr": "07:58:18",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "5",
+   "dep": "07:55:00",
+   "arr": "07:58:18",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "5",
+   "dep": "08:10:00",
+   "arr": "08:13:18",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "5",
+   "dep": "08:10:00",
+   "arr": "08:13:18",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "5",
+   "dep": "08:12:00",
+   "arr": "08:14:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "19",
+   "dep": "08:23:00",
+   "arr": "08:26:58",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "19",
+   "dep": "08:23:00",
+   "arr": "08:26:58",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "5",
+   "dep": "08:25:00",
+   "arr": "08:28:58",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "5",
+   "dep": "08:25:00",
+   "arr": "08:28:58",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "19",
+   "dep": "08:32:00",
+   "arr": "08:34:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "5",
+   "dep": "08:41:00",
+   "arr": "08:44:58",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "5",
+   "dep": "08:41:00",
+   "arr": "08:44:58",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "5",
+   "dep": "08:42:00",
+   "arr": "08:44:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "5",
+   "dep": "08:57:00",
+   "arr": "08:59:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "19",
+   "dep": "08:58:00",
+   "arr": "09:01:58",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "19",
+   "dep": "08:58:00",
+   "arr": "09:01:58",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "5",
+   "dep": "08:58:00",
+   "arr": "09:01:18",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Chef de Baie (parc activité)"
+  },
+  {
+   "line": "5",
+   "dep": "08:58:00",
+   "arr": "09:01:18",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Chef de Baie (parc activité)"
+  },
+  {
+   "line": "5",
+   "dep": "09:12:00",
+   "arr": "09:14:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "19",
+   "dep": "09:21:00",
+   "arr": "09:24:58",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "19",
+   "dep": "09:21:00",
+   "arr": "09:24:58",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "5",
+   "dep": "09:26:00",
+   "arr": "09:28:38",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Chef de Baie (parc activité)"
+  },
+  {
+   "line": "5",
+   "dep": "09:26:00",
+   "arr": "09:28:38",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Chef de Baie (parc activité)"
+  },
+  {
+   "line": "5",
+   "dep": "09:27:00",
+   "arr": "09:29:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "19",
+   "dep": "09:32:00",
+   "arr": "09:34:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "5",
+   "dep": "09:41:00",
+   "arr": "09:43:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "19",
+   "dep": "09:50:00",
+   "arr": "09:53:58",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "19",
+   "dep": "09:50:00",
+   "arr": "09:53:58",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "5",
+   "dep": "09:56:00",
+   "arr": "09:58:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "5",
+   "dep": "09:56:00",
+   "arr": "09:58:38",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Chef de Baie (parc activité)"
+  },
+  {
+   "line": "5",
+   "dep": "09:56:00",
+   "arr": "09:58:38",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Chef de Baie (parc activité)"
+  },
+  {
+   "line": "5",
+   "dep": "10:11:00",
+   "arr": "10:13:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "19",
+   "dep": "10:12:00",
+   "arr": "10:14:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "5",
+   "dep": "10:26:00",
+   "arr": "10:28:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "5",
+   "dep": "10:26:00",
+   "arr": "10:28:38",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Chef de Baie (parc activité)"
+  },
+  {
+   "line": "5",
+   "dep": "10:26:00",
+   "arr": "10:28:38",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Chef de Baie (parc activité)"
+  },
+  {
+   "line": "5",
+   "dep": "10:41:00",
+   "arr": "10:43:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "19",
+   "dep": "10:50:00",
+   "arr": "10:53:18",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "19",
+   "dep": "10:50:00",
+   "arr": "10:53:18",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "19",
+   "dep": "10:52:00",
+   "arr": "10:54:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "5",
+   "dep": "10:56:00",
+   "arr": "10:58:38",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Chef de Baie (parc activité)"
+  },
+  {
+   "line": "5",
+   "dep": "10:56:00",
+   "arr": "10:58:38",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Chef de Baie (parc activité)"
+  },
+  {
+   "line": "5",
+   "dep": "11:11:00",
+   "arr": "11:13:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "19",
+   "dep": "11:23:00",
+   "arr": "11:25:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "5",
+   "dep": "11:26:00",
+   "arr": "11:28:38",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "5",
+   "dep": "11:26:00",
+   "arr": "11:28:38",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "5",
+   "dep": "11:41:00",
+   "arr": "11:43:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "19",
+   "dep": "11:50:00",
+   "arr": "11:53:18",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "19",
+   "dep": "11:50:00",
+   "arr": "11:53:18",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "5",
+   "dep": "11:56:00",
+   "arr": "11:58:38",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "5",
+   "dep": "11:56:00",
+   "arr": "11:58:38",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "19",
+   "dep": "12:08:00",
+   "arr": "12:10:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "5",
+   "dep": "12:11:00",
+   "arr": "12:13:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "5",
+   "dep": "12:26:00",
+   "arr": "12:28:38",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "5",
+   "dep": "12:26:00",
+   "arr": "12:28:38",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "19",
+   "dep": "12:38:00",
+   "arr": "12:40:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "5",
+   "dep": "12:41:00",
+   "arr": "12:43:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "19",
+   "dep": "12:52:00",
+   "arr": "12:55:18",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "19",
+   "dep": "12:52:00",
+   "arr": "12:55:18",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "5",
+   "dep": "12:56:00",
+   "arr": "12:58:38",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "5",
+   "dep": "12:56:00",
+   "arr": "12:58:38",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "19",
+   "dep": "13:06:00",
+   "arr": "13:08:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "5",
+   "dep": "13:11:00",
+   "arr": "13:13:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "5",
+   "dep": "13:26:00",
+   "arr": "13:28:38",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "5",
+   "dep": "13:26:00",
+   "arr": "13:28:38",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "5",
+   "dep": "13:41:00",
+   "arr": "13:43:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "19",
+   "dep": "13:51:00",
+   "arr": "13:54:18",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "19",
+   "dep": "13:51:00",
+   "arr": "13:54:18",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "5",
+   "dep": "13:56:00",
+   "arr": "13:58:38",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Chef de Baie (parc activité)"
+  },
+  {
+   "line": "5",
+   "dep": "13:56:00",
+   "arr": "13:58:38",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Chef de Baie (parc activité)"
+  },
+  {
+   "line": "5",
+   "dep": "14:11:00",
+   "arr": "14:13:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "19",
+   "dep": "14:23:00",
+   "arr": "14:25:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "5",
+   "dep": "14:26:00",
+   "arr": "14:28:38",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Chef de Baie (parc activité)"
+  },
+  {
+   "line": "5",
+   "dep": "14:26:00",
+   "arr": "14:28:38",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Chef de Baie (parc activité)"
+  },
+  {
+   "line": "5",
+   "dep": "14:41:00",
+   "arr": "14:43:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "19",
+   "dep": "14:50:00",
+   "arr": "14:53:18",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "19",
+   "dep": "14:50:00",
+   "arr": "14:53:18",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "19",
+   "dep": "14:53:00",
+   "arr": "14:55:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "5",
+   "dep": "14:55:00",
+   "arr": "14:57:38",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Chef de Baie (parc activité)"
+  },
+  {
+   "line": "5",
+   "dep": "14:55:00",
+   "arr": "14:57:38",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Chef de Baie (parc activité)"
+  },
+  {
+   "line": "5",
+   "dep": "15:11:00",
+   "arr": "15:13:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "19",
+   "dep": "15:22:00",
+   "arr": "15:24:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "5",
+   "dep": "15:24:00",
+   "arr": "15:27:18",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Chef de Baie (parc activité)"
+  },
+  {
+   "line": "5",
+   "dep": "15:24:00",
+   "arr": "15:27:18",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Chef de Baie (parc activité)"
+  },
+  {
+   "line": "5",
+   "dep": "15:40:00",
+   "arr": "15:42:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "19",
+   "dep": "15:45:00",
+   "arr": "15:48:58",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "19",
+   "dep": "15:45:00",
+   "arr": "15:48:58",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "5",
+   "dep": "15:52:00",
+   "arr": "15:55:18",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "5",
+   "dep": "15:52:00",
+   "arr": "15:55:18",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "5",
+   "dep": "15:55:00",
+   "arr": "15:57:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "19",
+   "dep": "16:02:00",
+   "arr": "16:04:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "5",
+   "dep": "16:11:00",
+   "arr": "16:13:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "5",
+   "dep": "16:18:00",
+   "arr": "16:21:18",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "5",
+   "dep": "16:18:00",
+   "arr": "16:21:18",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "5",
+   "dep": "16:26:00",
+   "arr": "16:28:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "5",
+   "dep": "16:33:00",
+   "arr": "16:36:18",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "5",
+   "dep": "16:33:00",
+   "arr": "16:36:18",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "19",
+   "dep": "16:37:00",
+   "arr": "16:39:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "19",
+   "dep": "16:39:00",
+   "arr": "16:42:58",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "19",
+   "dep": "16:39:00",
+   "arr": "16:42:58",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "5",
+   "dep": "16:41:00",
+   "arr": "16:43:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "5",
+   "dep": "16:49:00",
+   "arr": "16:52:18",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "5",
+   "dep": "16:49:00",
+   "arr": "16:52:18",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "5",
+   "dep": "16:56:00",
+   "arr": "16:58:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "5",
+   "dep": "17:04:00",
+   "arr": "17:07:58",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "5",
+   "dep": "17:04:00",
+   "arr": "17:07:58",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "5",
+   "dep": "17:12:00",
+   "arr": "17:14:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "19",
+   "dep": "17:19:00",
+   "arr": "17:22:58",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "19",
+   "dep": "17:19:00",
+   "arr": "17:22:58",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "5",
+   "dep": "17:21:00",
+   "arr": "17:24:58",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "5",
+   "dep": "17:21:00",
+   "arr": "17:24:58",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "5",
+   "dep": "17:28:00",
+   "arr": "17:30:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "5",
+   "dep": "17:38:00",
+   "arr": "17:41:58",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "5",
+   "dep": "17:38:00",
+   "arr": "17:41:58",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "19",
+   "dep": "17:43:00",
+   "arr": "17:45:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "5",
+   "dep": "17:43:00",
+   "arr": "17:45:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "19",
+   "dep": "17:49:00",
+   "arr": "17:52:58",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "19",
+   "dep": "17:49:00",
+   "arr": "17:52:58",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "5",
+   "dep": "17:55:00",
+   "arr": "17:58:58",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "5",
+   "dep": "17:55:00",
+   "arr": "17:58:58",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "5",
+   "dep": "17:58:00",
+   "arr": "18:00:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "5",
+   "dep": "18:11:00",
+   "arr": "18:14:58",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "5",
+   "dep": "18:11:00",
+   "arr": "18:14:58",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "5",
+   "dep": "18:12:00",
+   "arr": "18:14:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "19",
+   "dep": "18:17:00",
+   "arr": "18:19:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "19",
+   "dep": "18:19:00",
+   "arr": "18:22:58",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "19",
+   "dep": "18:19:00",
+   "arr": "18:22:58",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "5",
+   "dep": "18:28:00",
+   "arr": "18:31:58",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "5",
+   "dep": "18:28:00",
+   "arr": "18:31:58",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "5",
+   "dep": "18:42:00",
+   "arr": "18:44:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "5",
+   "dep": "18:54:00",
+   "arr": "18:57:18",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "5",
+   "dep": "18:54:00",
+   "arr": "18:57:18",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Chef de Baie (port)"
+  },
+  {
+   "line": "19",
+   "dep": "19:12:00",
+   "arr": "19:14:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "5",
+   "dep": "19:12:00",
+   "arr": "19:14:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "19",
+   "dep": "19:19:00",
+   "arr": "19:22:18",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "19",
+   "dep": "19:19:00",
+   "arr": "19:22:18",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "5",
+   "dep": "19:21:00",
+   "arr": "19:23:38",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Chef de Baie (parc activité)"
+  },
+  {
+   "line": "5",
+   "dep": "19:21:00",
+   "arr": "19:23:38",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Chef de Baie (parc activité)"
+  },
+  {
+   "line": "5",
+   "dep": "19:43:00",
+   "arr": "19:45:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "5",
+   "dep": "19:46:00",
+   "arr": "19:48:38",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Chef de Baie (parc activité)"
+  },
+  {
+   "line": "5",
+   "dep": "19:46:00",
+   "arr": "19:48:38",
+   "service": "CA_LA_ROCHELLE:Timetable:33",
+   "headsign": "Chef de Baie (parc activité)"
+  },
+  {
+   "line": "19",
+   "dep": "20:15:00",
+   "arr": "20:17:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "5",
+   "dep": "20:15:00",
+   "arr": "20:17:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "5",
+   "dep": "20:15:00",
+   "arr": "20:17:38",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Chef de Baie (parc activité)"
+  },
+  {
+   "line": "19",
+   "dep": "20:19:00",
+   "arr": "20:22:18",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Dames Blanches"
+  },
+  {
+   "line": "5",
+   "dep": "20:46:00",
+   "arr": "20:48:38",
+   "service": "CA_LA_ROCHELLE:Timetable:4",
+   "headsign": "Port-Neuf"
+  },
+  {
+   "line": "5",
+   "dep": "20:47:00",
+   "arr": "20:49:38",
+   "service": "CA_LA_ROCHELLE:Timetable:9",
+   "headsign": "Chef de Baie (parc activité)"
+  }
+ ]
+}

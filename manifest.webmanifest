@@ -1,0 +1,10 @@
+{
+  "name": "Bus vers la gare",
+  "short_name": "Bus gare",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f5f4",
+  "theme_color": "#0b6e4f",
+  "lang": "fr",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
